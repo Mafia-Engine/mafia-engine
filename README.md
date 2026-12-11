@@ -1,3 +1,3 @@
 # Mafia Engine
 
-A composable action processing library written in Rust.
+A composable, synchronous, input-driven action processing library written in Rust.
